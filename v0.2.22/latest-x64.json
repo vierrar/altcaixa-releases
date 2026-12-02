@@ -1,0 +1,11 @@
+{
+  "version": "0.2.22",
+  "notes": "Melhorias visuais na tela de carregamento, Central de Ajuda, Perfil da loja, autenticação e correção do splash de atualização.",
+  "pub_date": "2026-12-02T22:20:51.155Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUN3V6T2xQbUErVnJpRWxJVUU0Z1p0ellONUhNaDRraDJGakRvQlhpdXh2MlNqS0hNNGdONXNiOEpMRjZUM3c1THVhc2loOXIwWWdGL1BNWW1nc3JpNGo0NWNsOGJUa0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjQ5OTIyCWZpbGU6QWx0Q2FpeGFfMC4yLjIyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMjIKdDRIWmczdHJvbGF3cFhvQTZEVWtVaDVzQWV5RHgyNzZ3RWFzUjhyVzJVNzVSWjJsa1hpek1CcTBucnMrczhLOXl1VjZVSXorR04rSDRqN0NwMjZOQmc9PQo=",
+      "url": "https://raw.githubusercontent.com/vierrar/altcaixa-releases/main/v0.2.22/AltCaixa_0.2.22_x64-setup.exe"
+    }
+  }
+}

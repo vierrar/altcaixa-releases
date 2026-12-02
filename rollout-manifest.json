@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T21:46:15.743770+00:00",
+  "generatedAt": "2026-12-02T22:20:52.835666+00:00",
   "repository": "vierrar/altcaixa-releases",
   "releases": [
     {
@@ -339,6 +339,24 @@
       "minPrincipalVersion": "0.2.2",
       "rollout": {
         "mode": "pilot",
+        "allowedStoreIds": [],
+        "blockedStoreIds": []
+      },
+      "artifacts": {
+        "windows-x86_64": {
+          "updaterJsonUrl": "https://raw.githubusercontent.com/vierrar/altcaixa-releases/main/v0.2.21/latest-x64.json",
+          "sha256": "a2bd9c82c1e2e96bdadda6af73663623b88922f8fa0408074968fb9a83b28ce2"
+        }
+      }
+    },
+    {
+      "version": "0.2.22",
+      "publishedAt": "2026-12-02T22:20:52.824Z",
+      "status": "active",
+      "notes": "Melhorias visuais na tela de carregamento, Central de Ajuda, Perfil da loja, autenticação e correção do splash de atualização.",
+      "minPrincipalVersion": "0.2.2",
+      "rollout": {
+        "mode": "pilot",
         "allowedStoreIds": [
           "store_95e9b1355c0d597c342dfcec"
         ],
@@ -346,8 +364,8 @@
       },
       "artifacts": {
         "windows-x86_64": {
-          "updaterJsonUrl": "https://raw.githubusercontent.com/vierrar/altcaixa-releases/main/v0.2.21/latest-x64.json",
-          "sha256": "a2bd9c82c1e2e96bdadda6af73663623b88922f8fa0408074968fb9a83b28ce2"
+          "updaterJsonUrl": "https://raw.githubusercontent.com/vierrar/altcaixa-releases/main/v0.2.22/latest-x64.json",
+          "sha256": "dc4d91837c453cb107e1d4cc236e87bd7135bd55e821fc81f78561cc71aa1b72"
         }
       }
     }

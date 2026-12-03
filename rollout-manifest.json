@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T03:50:58.936130+00:00",
+  "generatedAt": "2026-12-03T04:53:43.280751+00:00",
   "repository": "vierrar/altcaixa-releases",
   "releases": [
     {
@@ -376,14 +376,15 @@
       "rollout": {
         "mode": "pilot",
         "allowedStoreIds": [
-          "store_95e9b1355c0d597c342dfcec"
+          "store_95e9b1355c0d597c342dfcec",
+          "store_4434132ed3015dbe77703450"
         ],
         "blockedStoreIds": []
       },
       "artifacts": {
         "windows-x86_64": {
           "updaterJsonUrl": "https://raw.githubusercontent.com/vierrar/altcaixa-releases/main/v0.2.23/latest-x64.json",
-          "sha256": "1393edd157460939ba96cf629accb0edf27f8278ca0b494ac6d48b3f2aeceab2"
+          "sha256": "340fad53a718af94fc7be232bdb12fce8f7e1daa86ccc5e5e9c4bc39f4efd38a"
         }
       }
     }

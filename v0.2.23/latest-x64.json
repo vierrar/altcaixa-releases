@@ -1,10 +1,10 @@
 {
   "version": "0.2.23",
   "notes": "Melhorias visuais na tela de carregamento, Central de Ajuda, Perfil da loja, autenticação e correção do splash de atualização.",
-  "pub_date": "2026-12-03T03:47:54.276Z",
+  "pub_date": "2026-12-03T04:53:39.181Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUN3V6T2xQbUErVm5ONGJ2ZHFVYytmK1AzMW1yemkwS2NmQmgxamMvRzV0WU9qNUNGTW0ra0dJUXpjdGpsSTFxNFBQRk92OE1NNGJnNTMzTkhYNmFVMnJkQmw0c2RSUndFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjY5NjI5CWZpbGU6QWx0Q2FpeGFfMC4yLjIzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMjMKRXdpbE42MVYraGZyRDFiSERrVXZsczdScHJsTTBJK0dtNHpmZ3JmWG1JL3gzTlBkVHRrTWlmUWQrT3JQRWVHN1dxaCtrbDJUVlBOYUhSTWxYL2p0QkE9PQo=",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUN3V6T2xQbUErVnY2b29VTEZnVlRGNnJPQ3RvQUFuKzZBUkRWanlEWTN1WFhFNk5kUDNoUXFSZzN0VmZJOFJVdGR5VjAxS3RXWE91VGdtOXpwVkZQdk5iMWl4bDg2REF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjcyOTQwCWZpbGU6QWx0Q2FpeGFfMC4yLjIzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMjMKUkh1WGtlTVNnQnBhSnhubHF2N2JvZTBhRFhYSzlhTjcrVVNrS1dmdGJja3p1VTR0cll5SmhDV0ZBVFVxWGpnMkt4WlVFeGpqWnArRnNXV0didGxCRFE9PQo=",
       "url": "https://raw.githubusercontent.com/vierrar/altcaixa-releases/main/v0.2.23/AltCaixa_0.2.23_x64-setup.exe"
     }
   }

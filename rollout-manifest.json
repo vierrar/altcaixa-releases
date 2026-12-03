@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T04:53:43.280751+00:00",
+  "generatedAt": "2026-12-03T13:34:06.026676+00:00",
   "repository": "vierrar/altcaixa-releases",
   "releases": [
     {
@@ -376,8 +376,7 @@
       "rollout": {
         "mode": "pilot",
         "allowedStoreIds": [
-          "store_95e9b1355c0d597c342dfcec",
-          "store_4434132ed3015dbe77703450"
+          "store_59ba3cbd3f44b71096969986"
         ],
         "blockedStoreIds": []
       },
